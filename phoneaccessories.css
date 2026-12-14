@@ -1,0 +1,111 @@
+html, body{
+    background-color:black;
+}
+
+/* Start of Navbar CSS */
+.navbar {
+    background-color: black;
+    padding:5px 5px;
+}
+.navbar-brand img {
+    height: 55px;
+    width: auto;
+    object-fit: contain;
+    transform: rotate(-2deg)  
+}
+
+.brand-text {
+    font-family: 'Space Grotesk', sanserif
+}
+
+.hover-1:hover{
+    color: white;
+    font-weight: bold;
+    background-color: #00a8ff;
+    transform: scale(1.05);
+    overflow: hidden;
+    border-radius:8px;
+}
+
+.hover-2:hover{
+    color: white;
+    font-weight: bold;
+    background-color: #3b82f6;
+    transform: scale(1.05);
+    overflow: hidden;
+    border-radius:8px;
+}
+
+.hover-3:hover{
+    color: white;
+    font-weight: bold;
+    background-color: #7c5dfa;
+    transform: scale(1.05);
+    overflow: hidden;
+    border-radius:8px;
+}
+
+.hover-4:hover{
+    color: white;
+    font-weight: bold;
+    background-color: #ab47fc;
+    transform: scale(1.05);
+    overflow: hidden;
+    border-radius:8px;
+}
+
+.hover-5:hover{
+    color: white;
+    font-weight: bold;
+    background-color: #d633ff;
+    transform: scale(1.05);
+    overflow: hidden;
+    border-radius:8px;
+}
+
+/* End of Navbar CSS */
+
+/*Background Image Text */
+header{
+    height: 600px;
+    width: 100%;
+    background-image: url("images/Bluewire BG.png");
+    background-size:cover;
+    background-repeat: no-repeat;
+    background-position: top center;
+}
+
+.special-text{
+    color: white;
+    font-family: 'Space Grotesk', sanserif;
+    margin-top: 5px;
+    text-align:center;
+    font-size: 5rem
+}
+
+
+
+
+/* Product Titles */
+.service-offset{
+    color: #00D9FF;
+    font-weight: bold;
+    font-size: 20px;
+    text-transform: uppercase;
+    text-shadow: 0 0 8px rgba(0, 217, 255, 0.5);
+    letter-spacing: 1px;
+}
+
+  
+/* Product Titles */
+.special-textthree {
+    color: #00D9FF;
+    font-weight: bold;
+    font-size: 20px;
+    text-transform: uppercase;
+    text-shadow: 0 0 8px rgba(0, 217, 255, 0.5);
+    letter-spacing: 1px;
+}
+
+}
+
